@@ -56,7 +56,7 @@ hiddenElements.forEach((el) => observer.observe(el));
 /* ------------------------------------------------------------------------- */
 
 function CalculatePercentage(number) {
-    const number_of_repos = 42;
+    const number_of_repos = 46;
 
     return (number / number_of_repos) * 100;
 }
@@ -66,6 +66,7 @@ var languages = new Map();
 languages.set("Assembly", [CalculatePercentage(1), "#6e4c13"]);
 languages.set("C", [CalculatePercentage(7), "#555555"]);
 languages.set("C++", [CalculatePercentage(4), "#f34b7d"]);
+languages.set("C#", [CalculatePercentage(2), "#7355dd"]);
 languages.set("CMake", [CalculatePercentage(1), "#da3434"])
 languages.set("Cuda", [CalculatePercentage(2), "#3a4e3a"]);
 languages.set("Dart", [CalculatePercentage(2), "#00b4ab"]);
@@ -77,7 +78,7 @@ languages.set("Rust", [CalculatePercentage(7), "#dea584"]);
 languages.set("Shell", [CalculatePercentage(1), "#89e051"])
 languages.set("VB.NET", [CalculatePercentage(1), "#945db7"]);
 languages.set("Vue", [CalculatePercentage(1), "#41b883"]);
-languages.set("Without language", [CalculatePercentage(2), "gray"]);
+languages.set("Without language", [CalculatePercentage(4), "gray"]);
 
 const mapArray = Array.from(languages);
 mapArray.sort((a, b) => b[1][0] - a[1][0]);
